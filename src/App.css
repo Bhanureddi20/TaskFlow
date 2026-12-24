@@ -1,0 +1,235 @@
+
+body {
+  margin: 0;
+  background-color: #f4f7fb;
+  font-family: Arial, sans-serif;
+}
+
+.dashboard {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 250px;
+  min-height: 100vh;
+  background: #172b4d;
+  color: white;
+  padding: 30px 20px;
+  flex-shrink: 0;
+  box-sizing: border-box;
+}
+
+.sidebar h2 {
+  color: white;
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 45px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar li {
+  padding: 15px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  color: #dbeafe;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.sidebar li:hover {
+  background: #31517c;
+  color: white;
+}
+
+.sidebar li.active {
+  background-color: #31577c;
+  color: white;
+  font-weight: bold;
+}
+
+/* MAIN CONTENT */
+.main-content {
+  flex: 1;
+  padding: 35px;
+  min-width: 0;
+}
+
+.main-content h2 {
+  font-weight: bold;
+}
+
+/* STATISTICS CARDS */
+.stat-card {
+  padding: 25px;
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+.stat-card h2 {
+  color: #2563eb;
+  margin-top: 12px;
+}
+
+/* TASK HEADER */
+.task-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 35px;
+}
+
+/* TASK CARDS */
+.task-card {
+  background: white;
+  padding: 22px;
+  border: 1px solid #e5eaf2;
+  border-radius: 14px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+  transition: 0.3s ease;
+}
+
+.task-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.task-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.task-card-header h5 {
+  font-weight: bold;
+  color: #1e293b;
+  margin: 0;
+}
+
+.task-description {
+  color: #64748b;
+  margin-top: 15px;
+  margin-bottom: 18px;
+}
+
+.status-badge,
+.priority-badge {
+  padding: 7px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.status-badge.completed {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.status-badge.pending {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.task-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.priority-badge.high {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.priority-badge.medium {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.priority-badge.low {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.due-date {
+  color: #64748b;
+  font-size: 14px;
+}
+
+.task-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+  .sidebar {
+    width: 170px;
+    padding: 20px 12px;
+  }
+
+  .main-content {
+    padding: 15px;
+  }
+
+  /* DUE DATE BADGES */
+
+.due-badge {
+  padding: 7px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.due-badge.overdue {
+  background-color: #fee2e2;
+  color: #dc2626;
+}
+
+.due-badge.today {
+  background-color: #fef3c7;
+  color: #b45309;
+}
+
+.due-badge.upcoming {
+  background-color: #dcfce7;
+  color: #15803d;
+}
+}
+
+/* DUE DATE BADGES */
+
+.due-badge {
+  display: inline-block;
+  padding: 7px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.due-badge.overdue {
+  background-color: #fee2e2;
+  color: #dc2626;
+}
+
+.due-badge.today {
+  background-color: #fef3c7;
+  color: #b45309;
+}
+
+.due-badge.upcoming {
+  background-color: #dcfce7;
+  color: #15803d;
+}
